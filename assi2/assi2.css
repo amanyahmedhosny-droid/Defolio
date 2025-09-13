@@ -1,0 +1,260 @@
+:root {
+    --main-color: #0d6efd;
+
+
+}
+
+
+* {
+
+    font-family: Arial, sans-serif;
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+
+}
+
+
+
+nav {
+
+
+    font-size: 18px !important;
+
+}
+
+.nav-item:hover {
+
+    border-bottom: 2px solid white;
+}
+
+header {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../assi2/def.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100vh;
+
+}
+
+.home-content h1 {
+    font-size: 60px;
+    font-weight: 700;
+
+
+
+}
+
+.home-content p {
+    font-size: 45px;
+    font-weight: 400;
+}
+
+.about-title {
+    position: relative;
+}
+
+.about-title::after {
+    content: "";
+    position: absolute;
+    width: 20%;
+    height: 3px;
+    left: 0;
+    top: 100%;
+    background-color: var(--main-color);
+
+}
+
+.card-body {
+    text-align: center;
+    /* width: 100%; */
+
+}
+
+.card-body i {
+    border: 6px solid var(--main-color) !important;
+    padding: 20px;
+    display: inline-block;
+    border-radius: 50%;
+}
+
+.card-body i:hover {
+    background-color: var(--main-color) !important;
+    color: white !important;
+    transform: scale(1.1);
+    border-color: rgb(182, 214, 237) !important;
+
+}
+
+
+.services-container .card {
+    height: auto;
+
+    /* box-shadow: 0 0 15px rgba(0, 0, 0, 0.1); */
+    border-radius: 5%;
+
+    .services-container .card {
+        width: 100%;
+        max-width: 100%;
+    }
+
+}
+
+.services-container .card p {
+    color: #4e4e4e;
+}
+
+.services-container h2 {
+    font-size: 45px;
+}
+
+.service-title {
+    position: relative;
+}
+
+.service-title h2::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -10px;
+    width: 60px;
+    height: 3px;
+    background-color: var(--main-color);
+    border-radius: 2px;
+}
+
+.counter {
+
+    background-image: url(../assi2/WhatsApp\ Image\ 2025-08-27\ at\ 22.46.27_24153203.jpg);
+    height: 450px;
+    width: 100%;
+    position: relative;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+
+.counter .row {
+    position: relative;
+    z-index: 2;
+}
+
+.layer {
+    background-color: rgba(0, 120, 255, 0.7);
+    height: 450px;
+    width: 100%;
+    position: absolute;
+
+
+}
+
+.counter i {
+    color: white !important;
+    border: 8px solid #e7ebf0 !important;
+    border-radius: 50%;
+    height: 80px;
+    font-size: 30px;
+    width: 80px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+
+}
+
+.container-info {
+    color: white;
+    margin: 15px;
+}
+
+.portfolio-title {
+    position: relative;
+    text-align: center;
+}
+
+.portfolio-title h2::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -10px;
+    width: 60px;
+    height: 3px;
+    background-color: var(--main-color);
+    border-radius: 2px;
+}
+
+.card {
+    border-radius: 0;
+    padding: 0;
+
+}
+
+.card-img-top:hover {
+
+    transform: scale(1.2);
+
+}
+
+.card-img-top {
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.item {
+    overflow: hidden;
+}
+
+.carousel {
+    background-image: url(OIP.jpeg);
+    background-attachment: fixed;
+    position: relative;
+    width: 100%;
+    height: 550px;
+    background-size: cover;
+    background-position: center;
+}
+
+.carousel-layer {
+    background-color: rgba(0, 120, 255, 0.7);
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    z-index: 1;
+
+}
+
+.carousel-body {
+    z-index: 2;
+    position: relative;
+    text-align: center;
+    color: rgb(233, 248, 252);
+    padding-top: 100px;
+}
+.carousel-body img{
+
+    border-radius: 50% !important;
+    border: white solid 4px;
+}
+.circle-btn {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background-color: rgb(120, 189, 241);
+  border: none;
+  margin: 0 5px;
+  cursor: pointer;
+  opacity: 0.5;
+  transition: opacity 0.3s ease;
+}
+
+.circle-btn.active {
+  opacity: 1;
+  background-color: #ffffff;
+  z-index: 3;
+  position: relative;
+}
